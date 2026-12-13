@@ -8,9 +8,9 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-  <url><loc>https://novakit.tech/about</loc><lastmod>2026-08-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://novakit.tech/about</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://novakit.tech/results</loc><lastmod>2026-07-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://novakit.tech/free</loc><lastmod>2026-08-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://novakit.tech/free</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://novakit.tech/</loc><lastmod>2026-08-05</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://novakit.tech/blog/</loc><lastmod>2026-08-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://novakit.tech/kits/</loc><lastmod>2026-09-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -191,12 +191,12 @@
   <url><loc>https://novakit.tech/blog/the-ai-film-prompt-that-gives-sora-a-character-not-just-a-scene</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/the-book-cover-brief-your-designer-actually-needs</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/the-event-speech-that-lands</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://novakit.tech/blog/the-holiday-greeting-written-for-everyone-and-why-it-lands-with-no-one</loc><lastmod>2026-06-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://novakit.tech/blog/the-linkedin-post-that-actually-gets-read-and-why-format-is-everything</loc><lastmod>2026-06-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://novakit.tech/blog/the-holiday-greeting-written-for-everyone-and-why-it-lands-with-no-one</loc><lastmod>2026-07-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://novakit.tech/blog/the-linkedin-post-that-actually-gets-read-and-why-format-is-everything</loc><lastmod>2026-07-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/the-podcast-script-that-sounds-like-you-wrote-it-not-like-youre-reading-it</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/the-sales-page-that-sounds-like-it-was-written-about-your-product</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://novakit.tech/blog/the-screenplay-ai-gets-wrong-and-what-a-trained-script-skill-fixes</loc><lastmod>2026-06-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://novakit.tech/blog/the-short-story-ai-gets-right-when-it-knows-your-genre</loc><lastmod>2026-06-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://novakit.tech/blog/the-screenplay-ai-gets-wrong-and-what-a-trained-script-skill-fixes</loc><lastmod>2026-07-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://novakit.tech/blog/the-short-story-ai-gets-right-when-it-knows-your-genre</loc><lastmod>2026-07-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/the-wedding-speech-that-sounds-like-you-not-like-a-template</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/travel-itinerary-planner</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/twitter-x-thread-engine-why-your-threads-get-ignored</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -205,7 +205,7 @@
   <url><loc>https://novakit.tech/blog/video-script-engine-why-ai-scripts-fail</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/video-script-engine</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/visa-application-cover-letter</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://novakit.tech/blog/visa-cover-letter-questions-answered</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://novakit.tech/blog/visa-cover-letter-questions-answered</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/webinar-online-event-script</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/wedding-invitation-your-invitation-sets-the-tone</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/wedding-invitation</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -214,7 +214,7 @@
   <url><loc>https://novakit.tech/blog/what-investors-want-in-a-business-plan</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/why-ai-dialogue-sounds-flat</loc><lastmod>2026-08-11</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/why-ai-lesson-plans-fail-the-learning-objective-test</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://novakit.tech/blog/why-ai-poetry-reads-like-a-greeting-card-and-how-to-fix-it</loc><lastmod>2026-06-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://novakit.tech/blog/why-ai-poetry-reads-like-a-greeting-card-and-how-to-fix-it</loc><lastmod>2026-07-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/why-ai-travel-itineraries-feel-generic</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/why-cold-emails-get-deleted</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/why-menu-copy-fails-to-sell-food</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -223,8 +223,8 @@
   <url><loc>https://novakit.tech/blog/why-your-book-cover-looks-wrong</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/why-your-carousel-slides-get-scrolled-past</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/why-your-research-paper-structure-fails-peer-review</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://novakit.tech/blog/why-your-second-childrens-book-doesnt-sound-like-your-first</loc><lastmod>2026-06-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://novakit.tech/blog/your-brand-voice-is-the-one-thing-ai-cant-fake</loc><lastmod>2026-06-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://novakit.tech/blog/why-your-second-childrens-book-doesnt-sound-like-your-first</loc><lastmod>2026-07-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://novakit.tech/blog/your-brand-voice-is-the-one-thing-ai-cant-fake</loc><lastmod>2026-07-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/your-social-posts-arent-underperforming-your-brief-is</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/youtube-thumbnail-ctr-guide</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/blog/youtube-thumbnail-prompt-why-generic-fails</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -244,9 +244,9 @@
   <url><loc>https://novakit.tech/glossary/what-is-a-ugc-ad</loc><lastmod>2026-07-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/glossary/what-is-an-ai-prd</loc><lastmod>2026-07-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
-  <url><loc>https://novakit.tech/free-prd</loc><lastmod>2026-08-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://novakit.tech/free-story</loc><lastmod>2026-08-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://novakit.tech/free-ugc</loc><lastmod>2026-08-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://novakit.tech/free-prd</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://novakit.tech/free-story</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://novakit.tech/free-ugc</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://novakit.tech/what-is-novakit</loc><lastmod>2026-08-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://novakit.tech/claude-ai-skills-india</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://novakit.tech/best-claude-ai-skills</loc><lastmod>2026-08-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
