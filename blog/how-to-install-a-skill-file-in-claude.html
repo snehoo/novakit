@@ -12,7 +12,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>How to Install a .skill File in Claude (December 2026 Steps)</title>
-<meta content="Upload a .skill file to Claude in about a minute: turn on code execution, then Plugins → Add → Upload plugin (or Customize → Skills on older menus). Works on the free plan. Fixes for failed uploads." name="description"/>
+<meta content="Upload a .skill file to Claude in about a minute: turn on code execution, then Customize → Skills → Add → Upload skill, and pick it with / in chat. Works on the free plan. Fixes for failed uploads." name="description"/>
 <link href="https://novakit.tech/blog/how-to-install-a-skill-file-in-claude" rel="canonical"/>
 <style>
         body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; }
@@ -27,52 +27,52 @@
     </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"BlogPosting","@id":"https://novakit.tech/blog/how-to-install-a-skill-file-in-claude/#article","headline":"How to install a .skill file in Claude","description":"Step-by-step: turn on code execution, upload the .skill file through Plugins or Customize → Skills, switch it on, and fix failed uploads.","datePublished":"2026-12-18","dateModified":"2026-12-18","author":{"@type":"Person","@id":"https://novakit.tech/#author-snehal-patel","name":"Snehal Patel","url":"https://novakit.tech/about","sameAs":["https://www.linkedin.com/in/snehalpateldev/"]},"publisher":{"@id":"https://novakit.tech/#organization"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://novakit.tech/blog/how-to-install-a-skill-file-in-claude"},"image":"https://novakit.tech/og-image.png"},
+{"@type":"BlogPosting","@id":"https://novakit.tech/blog/how-to-install-a-skill-file-in-claude/#article","headline":"How to install a .skill file in Claude","description":"Step-by-step: turn on code execution, upload the .skill file in Customize → Skills, switch it on, use it with /, and fix failed uploads.","datePublished":"2026-12-18","dateModified":"2026-12-18","author":{"@type":"Person","@id":"https://novakit.tech/#author-snehal-patel","name":"Snehal Patel","url":"https://novakit.tech/about","sameAs":["https://www.linkedin.com/in/snehalpateldev/"]},"publisher":{"@id":"https://novakit.tech/#organization"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://novakit.tech/blog/how-to-install-a-skill-file-in-claude"},"image":"https://novakit.tech/og-image.png"},
 {"@type":"HowTo","name":"Install a .skill file in Claude","totalTime":"PT2M","step":[
  {"@type":"HowToStep","position":1,"name":"Turn on code execution","text":"In Claude, open Settings → Capabilities and switch on Code execution and file creation (called Create and edit files in the newer settings layout)."},
- {"@type":"HowToStep","position":2,"name":"Open the upload screen","text":"Click Plugins in the sidebar (or go to claude.ai/plugins), click Add, then Upload plugin. If your sidebar still shows Customize, go to Customize → Skills, click +, then Create skill, then Upload a skill."},
- {"@type":"HowToStep","position":3,"name":"Upload the file","text":"Choose the .skill file. It is a ZIP archive with the skill folder inside, which is the format Claude asks for."},
- {"@type":"HowToStep","position":4,"name":"Check it is switched on","text":"Find the skill in your list and make sure its toggle is on. Then ask for the task in a new chat, or name the skill in your message."}]},
+ {"@type":"HowToStep","position":2,"name":"Open the upload screen","text":"Open your skills page (Customize → Skills, at claude.ai/customize/skills). Click Add or +, then Upload skill (on some menus: Create skill, then Upload a skill)."},
+ {"@type":"HowToStep","position":3,"name":"Upload the file","text":"Choose the .skill file. Claude accepts .skill files directly; it is a ZIP archive with the skill folder inside."},
+ {"@type":"HowToStep","position":4,"name":"Check it is switched on","text":"Find the skill in your list and make sure its toggle is on. Then type / in a new chat and pick the skill, or just ask for the task."}]},
 {"@type":"FAQPage","mainEntity":[
  {"@type":"Question","name":"Does a .skill file work on the free Claude plan?","acceptedAnswer":{"@type":"Answer","text":"Yes. Anthropic lists skills for Free, Pro, Max, Ultra, Team and Enterprise plans. Code execution has to be switched on."}},
- {"@type":"Question","name":"Why does my skill upload fail?","acceptedAnswer":{"@type":"Answer","text":"Anthropic lists these causes: the ZIP is too big, the folder name does not match the skill name, the skill file is missing, or the name or description has invalid characters. If the file picker will not select a .skill file, rename it to .zip; it is the same file."}},
- {"@type":"Question","name":"Claude is not using my skill. What do I check?","acceptedAnswer":{"@type":"Answer","text":"Check that code execution is on and that the skill's toggle is on. Claude decides when to use a skill from its description, so ask for the task plainly or name the skill in your message."}}]},
+ {"@type":"Question","name":"Why does my skill upload fail?","acceptedAnswer":{"@type":"Answer","text":"Anthropic lists these causes: the ZIP is too big, the folder name does not match the skill name, the skill file is missing, or the name or description has invalid characters. Claude accepts .skill files directly; if your file picker greys it out, rename it to .zip, since it is the same file."}},
+ {"@type":"Question","name":"Claude is not using my skill. What do I check?","acceptedAnswer":{"@type":"Answer","text":"Check that code execution is on and that the skill's toggle is on. Claude decides when to use a skill from its description, so ask for the task plainly, or type / in the message box and pick the skill yourself."}}]},
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NovaKit","item":"https://novakit.tech"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://novakit.tech/blog"},{"@type":"ListItem","position":3,"name":"How to install a .skill file in Claude","item":"https://novakit.tech/blog/how-to-install-a-skill-file-in-claude"}]}]}
 </script>
 </head>
 <body>
 <p><a href="/">NovaKit</a> › <a href="/blog">Blog</a></p>
 <h1>How to install a .skill file in Claude</h1>
-<p class="byline">By Snehal Patel · 18 December 2026 · Steps checked against Anthropic's help pages on this date</p>
+<p class="byline">By Snehal Patel · 18 December 2026 · Steps checked against Anthropic's docs on this date</p>
 
 <div class="answer">
-<p><strong>Short answer:</strong> switch on code execution in Settings → Capabilities, then click <strong>Plugins → Add → Upload plugin</strong> and choose the .skill file. If your sidebar still shows <strong>Customize</strong>, the path is <strong>Customize → Skills → + → Create skill → Upload a skill</strong>. Make sure the skill's toggle is on. It takes about a minute, and the free Claude plan works.</p>
+<p><strong>Short answer:</strong> switch on code execution in Settings → Capabilities, then go to <strong>Customize → Skills</strong>, click <strong>Add</strong> (or <strong>+</strong>) and choose <strong>Upload skill</strong>, and pick the .skill file. Make sure its toggle is on, then type <strong>/</strong> in a new chat and pick it. It takes about a minute, and the free Claude plan works.</p>
 </div>
 
 <h2>What a .skill file is</h2>
-<p>A .skill file is a ZIP archive. Inside is one folder named after the skill, with a <code>SKILL.md</code> file (the instructions and a short description) and sometimes extra files the skill reads. That is the layout Claude asks for when you upload a skill, so you don't need to unzip or change anything.</p>
+<p>A .skill file is a ZIP archive. Inside is one folder named after the skill, with a <code>SKILL.md</code> file (the instructions and a short description) and sometimes extra files the skill reads. Claude accepts .skill files directly, so you don't need to unzip or change anything.</p>
 
 <h2>Step by step</h2>
 <ol>
 <li><strong>Turn on code execution.</strong> Open Settings → Capabilities and switch on <em>Code execution and file creation</em>. In the newer settings layout it is called <em>Create and edit files</em>. On a Team or Enterprise plan, an admin turns on skills and code execution under Organization settings → Plugins &amp; skills.</li>
-<li><strong>Open the upload screen.</strong> Click <strong>Plugins</strong> in the sidebar, or go to claude.ai/plugins. Click <strong>Add</strong>, then <strong>Upload plugin</strong>.<br>Older menus: go to <strong>Customize → Skills</strong> (claude.ai/customize/skills), click <strong>+</strong>, then <strong>Create skill</strong>, then <strong>Upload a skill</strong>.</li>
+<li><strong>Open your skills page.</strong> Go to <strong>Customize → Skills</strong> (claude.ai/customize/skills). Click <strong>Add</strong> or <strong>+</strong>, then <strong>Upload skill</strong>. On some menus it is <strong>Create skill</strong>, then <strong>Upload a skill</strong>.</li>
 <li><strong>Upload the .skill file.</strong> Pick the file you downloaded. It shows up in your list of skills.</li>
 <li><strong>Check the toggle.</strong> Skills you switch off are not available to Claude. Your list is at claude.ai/customize/skills/yours.</li>
-<li><strong>Use it.</strong> Start a new chat and ask for the task. Claude picks a skill when your request matches its description. You can also name it: "use the LinkedIn Post Engine skill to write a post about…".</li>
+<li><strong>Use it.</strong> Start a new chat, type <strong>/</strong> in the message box and pick the skill. Or just ask for the task: Claude also picks a skill by itself when your request matches its description.</li>
 </ol>
 <p>Uploaded skills are private to your account. Anthropic's pages say they are also used in Claude Code when you sign in with the same account.</p>
 
 <h2>If the upload fails</h2>
 <ul>
-<li><strong>The file picker won't select it.</strong> Rename <code>name.skill</code> to <code>name.zip</code> and upload again. It is the same file.</li>
+<li><strong>The file picker won't select it.</strong> Claude accepts .skill files, but if your picker greys it out, rename <code>name.skill</code> to <code>name.zip</code>. It is the same file.</li>
 <li><strong>"Missing skill file" or "name doesn't match".</strong> The folder inside the ZIP must be at the top level and named the same as the skill. If you edited or re-zipped the file yourself, zip the folder, not the files inside it.</li>
 <li><strong>Invalid characters.</strong> The skill name has a 64-character limit and the description 1,024 characters. Stray symbols in either can block the upload.</li>
-<li><strong>Uploaded, but Claude ignores it.</strong> Check that code execution is still on and the skill's toggle is on, then try again in a new chat and name the skill.</li>
+<li><strong>Uploaded, but Claude ignores it.</strong> Check that code execution is still on and the skill's toggle is on, then start a new chat and pick it from the <strong>/</strong> menu.</li>
 </ul>
 
 <h2>Where to get .skill files</h2>
 <p>You can write your own, or start with the <a href="/free">free LinkedIn Post Engine skill</a> to try the install once before buying anything. NovaKit's paid skills are one-time purchases with a 7-day refund; see the <a href="/skills/bundles/">bundles</a> or read <a href="/skills-vs-prompts">skills vs prompts</a> if you're not sure you need one.</p>
 
-<p style="font-size:0.9em;color:#666">Source: Anthropic Help Center, <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" rel="noopener">Use skills in Claude</a> and <a href="https://support.claude.com/en/articles/12512198-how-to-create-custom-skills" rel="noopener">How to create custom skills</a>, read 18 December 2026. Claude's menus change; if a step looks different, those pages have the current names. NovaKit is not affiliated with Anthropic.</p>
+<p style="font-size:0.9em;color:#666">Sources: Anthropic, <a href="https://claude.com/docs/skills/how-to" rel="noopener">Create custom skills</a>, <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" rel="noopener">Use skills in Claude</a> and <a href="https://claude.com/docs/plugins/overview" rel="noopener">Plugins</a>, read 18 December 2026. Claude's menus change; if a step looks different, those pages have the current names. NovaKit is not affiliated with Anthropic.</p>
 </body>
 </html>
