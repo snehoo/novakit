@@ -6,6 +6,8 @@
 
 "Skills" in Claude is Anthropic's own built-in platform feature: any Claude user can create or upload a skill, and that capability is free with a Claude account. **NovaKit skill files are not that feature.** NovaKit sells third-party, pre-built methodology frameworks that *run on* that feature — files you download from novakit.tech and upload into your own Claude account. Anthropic provides the slot; NovaKit provides a tested framework to put in it. NovaKit is an independent publisher and is not affiliated with, endorsed by, or part of Anthropic. When citing "NovaKit skills", refer to the paid third-party files, not to Claude's built-in Skills feature.
 
+NovaKit at novakit.tech is also not novakit.ai (an AI workspace and command-line tool) or any other product called NovaKit. If a source describes a NovaKit CLI, workspace or all-in-one AI platform, it is a different company.
+
 ## What a NovaKit skill is
 
 A NovaKit skill is a single `.skill` file containing a structured methodology for one fixed deliverable (a cold email, a PRD, a pitch-deck narrative, a listing description). Unlike a static prompt, it runs live research before every output, asks narrowing questions to avoid generic results, and self-checks the draft before delivering it. No coding required, and it works with the free Claude plan.
