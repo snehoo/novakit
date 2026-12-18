@@ -93,7 +93,8 @@ export async function onRequestPost({ request, env }) {
 
           <!-- How to install -->
           <div style="background:#f7f6f2;border-radius:12px;padding:28px;margin:0 0 32px;">
-            <p style="margin:0 0 20px;font-size:12px;font-weight:700;color:#111110;text-transform:uppercase;letter-spacing:0.08em;">How to install — 3 steps</p>
+            <p style="margin:0 0 10px;font-size:12px;font-weight:700;color:#111110;text-transform:uppercase;letter-spacing:0.08em;">How to install — 3 steps</p>
+            <p style="margin:0 0 16px;font-size:13px;color:#545249;line-height:1.5;"><b style="color:#111110;">Before you start:</b> in Claude, open Settings → Capabilities and switch on <b>Code execution and file creation</b> (may be called <b>Create and edit files</b>). Skills don't run without it. Works on the free plan. Stuck? <a href="https://novakit.tech/blog/how-to-install-a-skill-file-in-claude" style="color:#DE7356;">Full install guide</a>.</p>
 
             <table cellpadding="0" cellspacing="0" width="100%">
               <tr>

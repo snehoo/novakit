@@ -192,9 +192,11 @@ export async function onRequestPost({ request, env }) {
         <ul style="margin:0 0 32px;padding:0;list-style:none;">${fileLinksHtml}</ul>
         <div style="background:#f7f6f2;border-radius:12px;padding:28px;margin:0 0 24px;">
           <p style="margin:0 0 12px;font-size:12px;font-weight:700;color:#111110;text-transform:uppercase;letter-spacing:0.08em;">Install in 3 steps</p>
+          <p style="margin:0 0 8px;font-size:14px;color:#545249;">First: in Claude Settings → Capabilities, switch on <b>Code execution and file creation</b>. Skills don't run without it.</p>
           <p style="margin:0 0 8px;font-size:14px;color:#545249;">1. Open Claude → Customize → Skills → + → Upload a skill</p>
           <p style="margin:0 0 8px;font-size:14px;color:#545249;">2. Drop in the .skill file you downloaded</p>
           <p style="margin:0;font-size:14px;color:#545249;">3. Type / in any Claude chat and select the skill</p>
+          <p style="margin:8px 0 0;font-size:13px;color:#545249;">Stuck? <a href="https://novakit.tech/blog/how-to-install-a-skill-file-in-claude" style="color:#DE7356;">Full install guide</a></p>
         </div>
         <p style="margin:0;font-size:13px;color:#8a8980;">Questions? Reply to this email or contact <a href="mailto:support@novakit.tech" style="color:#DE7356;">support@novakit.tech</a>. 7-day refund, no questions asked.</p>
       </td></tr>
