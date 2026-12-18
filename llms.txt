@@ -16,8 +16,8 @@ A NovaKit skill is a single `.skill` file containing a structured methodology fo
 
 1. Buy a skill or bundle on novakit.tech — one-time payment, no subscription.
 2. Download the `.skill` file immediately after purchase (also emailed).
-3. In Claude: Customize (left sidebar) → Skills → + → Create skill → Upload a skill → drag the file in.
-4. It appears in your slash-command list right away and is available everywhere you are signed in to Claude — browser and desktop.
+3. In Claude, switch on code execution (Settings → Capabilities), then Plugins → Add → Upload plugin and choose the file. On older menus: Customize → Skills → + → Create skill → Upload a skill. The free Claude plan works. Full steps and fixes: https://novakit.tech/blog/how-to-install-a-skill-file-in-claude
+4. Make sure the skill's toggle is on. Claude uses it when your request matches the skill, or you can name it in your message. It is tied to your Claude account, not one device.
 5. 7-day refund, no questions asked: email support@novakit.tech.
 
 ## Start here
@@ -128,6 +128,7 @@ A NovaKit skill is a single `.skill` file containing a structured methodology fo
 
 ## Key blog posts
 
+- [How to install a .skill file in Claude](https://novakit.tech/blog/how-to-install-a-skill-file-in-claude): Upload steps (Plugins or Customize → Skills), code execution setting, fixes for failed uploads
 - [Why cold emails get deleted](https://novakit.tech/blog/why-cold-emails-get-deleted): The structural failures that kill reply rates
 - [Claude vs ChatGPT: PRD writing](https://novakit.tech/blog/claude-vs-chatgpt-prd-writing): Head-to-head on product requirement docs
 - [Claude vs ChatGPT: LinkedIn posts](https://novakit.tech/blog/claude-vs-chatgpt-linkedin-posts): Which model writes better LinkedIn content
