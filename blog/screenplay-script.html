@@ -34,7 +34,7 @@
   "headline": "The Script Your Shoot Needs — Not the One That Reads Well",
   "description": "Screenplay / Script Claude AI skill for video creators: why production scripts have different requirements, and how a calibrated skill writes for the shoot.",
   "datePublished": "2026-05-26",
-  "dateModified": "2026-07-06",
+  "dateModified": "2026-12-23",
   "author": {
     "@type": "Person",
     "@id": "https://novakit.tech/#author-snehal-patel",
@@ -254,6 +254,23 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
   .soft-cta{flex-direction:column;}
   footer{flex-direction:column;gap:16px;}
 }
+
+.reason-list{margin:32px 0;display:flex;flex-direction:column;}
+.reason-item{padding:28px 0;border-bottom:1px solid var(--border);}
+.reason-item:last-child{border-bottom:none;}
+.reason-label{display:flex;align-items:flex-start;gap:14px;margin-bottom:14px;}
+.reason-num{width:34px;height:34px;border-radius:8px;background:rgba(222,115,86,0.1);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;color:var(--accent);flex-shrink:0;margin-top:2px;}
+.reason-title{font-size:17px;font-weight:700;line-height:1.3;padding-top:6px;}
+.reason-body{font-size:15px;color:var(--muted);line-height:1.7;margin-bottom:14px;}
+.reason-fix{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 18px;}
+.reason-fix-label{font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--green-text);margin-bottom:6px;}
+.reason-fix-text{font-size:14px;color:var(--text);line-height:1.65;}
+.script-inline{background:var(--surface);border-left:3px solid var(--border);padding:14px 20px;margin:16px 0;font-family:'Geist Mono',monospace;font-size:13px;line-height:1.8;border-radius:0 8px 8px 0;}
+.script-inline-bad{border-left-color:rgba(220,80,80,0.4);background:rgba(220,80,80,0.04);}
+.script-inline-good{border-left-color:var(--green);background:rgba(52,211,153,0.04);}
+.script-inline-label{font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:8px;}
+.script-inline-bad .script-inline-label{color:rgba(220,80,80,0.7);}
+.script-inline-good .script-inline-label{color:var(--green-text);}
 </style>
 </head>
 <body>
@@ -318,7 +335,7 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
 </div>
 </div>
 <article class="post-body"><div style="background:var(--surface);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:14px 18px;margin-bottom:28px;font-size:15px;line-height:1.65;"><strong style="color:var(--text);">Quick answer:</strong> <span style="color:var(--muted);">For video creators and branded content producers, a script that sounds good in a document is only half the job. Here's what changes when the skill is calibrated to production, not the page.</span></div>
-<div style="background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px 28px;margin-bottom:36px;"><div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--faint);margin-bottom:14px;">In this guide</div><p style="font-size:15px;color:var(--text);line-height:1.6;margin-bottom:16px;">Screenplay / Script is a Claude AI skill — production-ready script output calibrated to your format, runtime, and message.</p><ol style="margin:0;padding-left:20px;color:var(--muted);font-size:15px;line-height:1.9;"><li><a href="#what-a-production-script-actually-requires" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What a Production Script Actually Requires</a></li><li><a href="#what-format-calibration-changes-for-video-work" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What Format Calibration Changes for Video Work</a></li><li><a href="#what-the-skill-does-for-video-creators" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What the Skill Does for Video Creators</a></li><li><a href="#generic-script-vs-production-calibrated-script" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Generic Script vs Production-Calibrated Script</a></li><li><a href="#who-gets-the-most-from-screenplay-script-as-a-creator" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Who Gets the Most from Screenplay / Script as a Creator</a></li><li><a href="#the-output-you-walk-away-with" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">The Output You Walk Away With</a></li></ol></div>
+<div style="background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px 28px;margin-bottom:36px;"><div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--faint);margin-bottom:14px;">In this guide</div><p style="font-size:15px;color:var(--text);line-height:1.6;margin-bottom:16px;">Screenplay / Script is a Claude AI skill — production-ready script output calibrated to your format, runtime, and message.</p><ol style="margin:0;padding-left:20px;color:var(--muted);font-size:15px;line-height:1.9;"><li><a href="#what-a-production-script-actually-requires" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What a Production Script Actually Requires</a></li><li><a href="#what-format-calibration-changes-for-video-work" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What Format Calibration Changes for Video Work</a></li><li><a href="#what-the-skill-does-for-video-creators" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What the Skill Does for Video Creators</a></li><li><a href="#generic-script-vs-production-calibrated-script" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Generic Script vs Production-Calibrated Script</a></li><li><a href="#descriptive-script-vs-dramatised-scene" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Descriptive Script vs Dramatised Scene</a></li><li><a href="#four-craft-failures-and-what-the-fix-looks-like" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Four Craft Failures — and What the Fix Looks Like</a></li><li><a href="#who-gets-the-most-from-screenplay-script-as-a-creator" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Who Gets the Most from Screenplay / Script as a Creator</a></li><li><a href="#the-output-you-walk-away-with" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">The Output You Walk Away With</a></li></ol></div>
 <p>You're two days out from a shoot. The client approved the concept, the location is booked, the camera operator is confirmed. All you need is the script locked. You give Claude the brief — 90-second brand video, two presenters, product demonstration in the middle — and it comes back with something that, on first read, seems usable. The sentences land. The structure makes sense. You send it to the client.</p>
 <p>They approve it. Then you get on set and discover the problems. Scene two asks a presenter to "move naturally around the product" with no specific direction — which means the shoot stalls while everyone debates what that means. The dialogue in scene three runs 40 seconds by itself, leaving no room for the cutaways you planned. The call-to-action at the end is soft and unmemorable, nothing you'd want to close a 90-second brand investment with. You patch it on the day, improvise, and deliver something that's fine. But you've spent half the shoot solving problems that should have been solved at the desk.</p>
 <p>This is the specific failure mode of generic AI for video creators: it writes for a reader, not a production. A script that reads well and shoots badly is a liability dressed up as a deliverable.</p>
@@ -406,6 +423,116 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
 </div>
 </div>
 <p>The right side is shootable in a single setup. The action is specific: close the laptop, that's a directable beat. The timestamp marks where the demo sequence begins, so the editor knows the structure before the footage is even in the timeline. The opening line earns attention in two seconds rather than spending twenty words on a generic pain-point statement that every SaaS brand has already used. This is what calibration to production context actually produces — not better prose, but a working document.</p>
+<h2 id="descriptive-script-vs-dramatised-scene">Descriptive Script vs <em>Dramatised Scene</em></h2>
+<p>Same setup — two colleagues, one of whom has just discovered the other has been taking credit for her work, meeting in a hallway before a presentation — written two ways. The scene information is identical. The craft is not.</p>
+<div class="before-after">
+<div class="ba-card ba-before">
+<div class="ba-header">Without NovaKit — Descriptive</div>
+<div class="ba-body">INT. OFFICE HALLWAY - DAY<br/><br/>
+SARAH walks quickly toward the conference room. She feels angry and betrayed after what she discovered. MARCUS spots her and approaches, looking nervous.<br/><br/>
+MARCUS<br/>
+Sarah, wait. I need to talk to you.<br/><br/>
+SARAH<br/>
+(angry)<br/>
+I know what you did, Marcus. You took credit for my work. How could you do that?<br/><br/>
+MARCUS<br/>
+I can explain. It wasn't supposed to happen that way.<br/><br/>
+Sarah shakes her head, feeling hurt and disappointed. She walks away, leaving Marcus standing alone in the hallway, feeling guilty.</div>
+</div>
+<div class="ba-card ba-after">
+<div class="ba-header">✓ With NovaKit Skill — Dramatised</div>
+<div class="ba-body">INT. HALLWAY - OUTSIDE CONFERENCE ROOM - DAY<br/><br/>
+The presentation boards are visible through the glass. Sarah's name is not on them.<br/><br/>
+SARAH moves fast, laptop under one arm, coffee untouched in her hand. Marcus steps out of the men's room, sees her, stops.<br/><br/>
+A beat. She doesn't slow down.<br/><br/>
+MARCUS<br/>
+Hey — five minutes before we—<br/><br/>
+SARAH<br/>
+I saw the deck.<br/><br/>
+She keeps walking. He falls in beside her.<br/><br/>
+MARCUS<br/>
+The Hendricks notes — I meant to add your name, it just—<br/><br/>
+SARAH<br/>
+(still moving)<br/>
+Don't.<br/><br/>
+She pushes through the conference room door. Marcus stands in the hallway.<br/><br/>
+Through the glass: Sarah sets her laptop on the table, smiles at the clients, says something that makes them laugh.<br/><br/>
+Marcus watches her work.</div>
+</div>
+</div>
+<p>The descriptive version reports what's happening and labels the emotions explicitly. The dramatised version removes every label — "angry," "guilty," "nervous" — and replaces them with behaviour: the untouched coffee, the pace that doesn't slow, the one-word line that shuts down the conversation. The scene's emotional content is identical. The reader's experience of it is completely different. In the first version, we're told Sarah is angry. In the second, we watch her not slow down — and that's worse for Marcus than anything she could have said.</p>
+<h2 id="four-craft-failures-and-what-the-fix-looks-like">Four Craft Failures — and <em>What the Fix Looks Like</em></h2>
+<div class="reason-list">
+<div class="reason-item">
+<div class="reason-label">
+<div class="reason-num">1</div>
+<div class="reason-title">Action lines report emotion instead of showing behaviour</div>
+</div>
+<div class="reason-body">
+        "John feels angry." "Sarah looks nervous." "Marcus is relieved." These sentences tell the reader what to feel about a character rather than showing the behaviour from which the reader draws their own conclusion. They're efficient — they convey the information in a few words — but efficiency isn't the goal of dramatic writing. The reader processing "John feels angry" is doing exactly that: processing a report. The reader watching John pick up a coffee cup, set it down, pick it up again, and then very carefully put it back without drinking from it — that reader is drawing their own conclusion from observable behaviour, and the experience of drawing a conclusion is different from the experience of receiving one.
+      </div>
+<div class="reason-fix">
+<div class="reason-fix-label">The fix — before and after</div>
+<div class="reason-fix-text">
+<div class="script-inline script-inline-bad">
+<div class="script-inline-label">✗ Reports emotion</div>
+            Sarah feels nervous as she waits for the results. She's been dreading this moment for weeks.
+          </div>
+<div class="script-inline script-inline-good">
+<div class="script-inline-label">✓ Shows behaviour</div>
+            Sarah checks her phone. No new messages. She checks it again. Puts it face-down on the table. Picks it up. Checks it again.
+          </div>
+          The second version contains no emotion word. The emotion is produced entirely by behaviour the reader can see — the specific, compulsive checking that anyone who's waited for something important recognises from the inside.
+        </div>
+</div>
+</div>
+<div class="reason-item">
+<div class="reason-label">
+<div class="reason-num">2</div>
+<div class="reason-title">Dialogue says what characters mean</div>
+</div>
+<div class="reason-body">
+        "I don't know if I can trust you anymore." "I've always cared about you more than you know." "I'm not ready to forgive you." These lines deliver the scene's emotional content directly. They're accurate — they state exactly what the character feels — and they produce no effect, because the gap between what people say and what they mean is where dramatic tension lives. When characters say exactly what they mean, there's no tension to read through. The scene is transparent, which means it's flat. Subtext is not a stylistic preference; it's the mechanism that makes a scene function as drama rather than as exposition.
+      </div>
+<div class="reason-fix">
+<div class="reason-fix-label">The fix</div>
+<div class="reason-fix-text">Ask what the character would actually say in this situation — not what they mean, but what they'd say instead of saying what they mean. People in conflict ask questions. They change the subject. They talk about something irrelevant. They say the opposite of what they feel and mean the original thing. "I don't know if I can trust you anymore" becomes "So. How was your weekend?" — said with a specific delivery that makes the question the most frightening thing in the scene, because both characters know exactly what it means.</div>
+</div>
+</div>
+<div class="reason-item">
+<div class="reason-label">
+<div class="reason-num">3</div>
+<div class="reason-title">Scenes resolve instead of turning</div>
+</div>
+<div class="reason-body">
+        A scene resolution wraps up what just happened and returns the characters to equilibrium. A scene turn changes the direction of what the next scene will be. Most AI-generated scripts and many first drafts end scenes with resolutions — the argument concludes, the meeting ends, the characters part on a note that summarises what just occurred. That closure is comfortable for the writer and deadening for the reader. The last image or line of a scene should change something — shift the power, reveal information, create a new problem, raise the stakes — so that the next scene begins in a different place than the previous one ended. Scenes that resolve don't do that. They just stop.
+      </div>
+<div class="reason-fix">
+<div class="reason-fix-label">The fix</div>
+<div class="reason-fix-text">Before writing the scene, name the turn: the specific moment where the scene's direction changes and the next scene becomes inevitable. Then write toward it rather than away from it. The scene's last line or image should be the turn, not a summary of the scene. If the last line of your scene could be cut without changing what the next scene needs to know, cut it — you've probably written past the turn into a resolution that wasn't needed.</div>
+</div>
+</div>
+<div class="reason-item">
+<div class="reason-label">
+<div class="reason-num">4</div>
+<div class="reason-title">Characters do exactly what the plot requires, in order</div>
+</div>
+<div class="reason-body">
+        In real life, people pursue their wants through indirection, misdirection, and the specific friction of not wanting to reveal what they want. In summary-mode scripts, characters do what the plot needs them to do, when it needs them to do it, in a sequence that makes the story's mechanics visible. Character A says the thing that sets up Character B's response. Character B responds in the way that allows Character A to make the decision the scene requires. Everything is efficient and nothing is alive. Behaviour that exists entirely to serve the plot's needs doesn't reveal character — it reveals the plot. And a story whose mechanics are visible is a story the reader is watching being assembled rather than experiencing.
+      </div>
+<div class="reason-fix">
+<div class="reason-fix-label">The fix</div>
+<div class="reason-fix-text">Ask what each character wants in this scene — not what the plot needs them to want, but what their specific psychology would produce as a want given where they are in the story. Then let them pursue it through the scene's specific circumstances, including the parts of those circumstances that resist their want. Characters who encounter friction, who try the wrong approach first, who almost get what they want before the scene turns — those characters feel real because their behaviour isn't perfectly calibrated to plot requirements.</div>
+</div>
+</div>
+</div>
+<div class="callout callout-blue">
+<div class="callout-icon">💡</div>
+<div class="callout-content">
+<div class="callout-label">What all four have in common</div>
+<p>Every summary-mode failure above is a choice to deliver information efficiently rather than to produce an experience dramatically. The fix in each case is the same: give the reader something to interpret rather than something to receive — behaviour rather than emotion labels, subtext rather than meaning, turns rather than resolutions, friction rather than efficiency.</p>
+</div>
+</div>
 <hr class="post-divider"/>
 <h2 id="who-gets-the-most-from-screenplay-script-as-a-creator">Who Gets the Most from <em>Screenplay / Script</em> as a Creator</h2>
 <div class="callout callout-green">
@@ -432,7 +559,7 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
 <span class="soft-cta-price">$6 · instant download · 7-day refund</span>
 </div>
 </div>
-<!-- nk-ilink-pair --><p><strong>Related reading:</strong> <a href="https://novakit.tech/blog/screenplay-script-that-describes-what-happens">The Script That Describes What Happens — and the One That Makes You Feel It</a>, <a href="https://novakit.tech/blog/screenplay-script-why-yours-reads-like-a-summary">Four Reasons AI-Written Scripts Read Like Plot Summaries</a></p><!-- /nk-ilink-pair -->
+<!-- /nk-ilink-pair -->
 <div class="post-tags">
 <span class="tags-label">Tags</span>
 <span class="tag">Screenplay</span>
@@ -445,11 +572,6 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
 <section class="related-section">
 <div class="related-label">More from the blog</div>
 <div class="related-grid">
-<a class="related-card" href="screenplay-script">
-<div class="rc-cat">Skill Deep-Dive</div>
-<div class="rc-title">The Screenplay AI Gets Wrong — and What a Trained Script Skill Fixes</div>
-<div class="rc-meta">25 May 2026 · 7 min read</div>
-</a>
 <!-- TODO: update when live -->
 <a class="related-card" href="video-script-engine">
 <div class="rc-cat">Skill Deep-Dive</div>

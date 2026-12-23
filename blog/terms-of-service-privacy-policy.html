@@ -34,7 +34,7 @@
   "headline": "Why Your Terms of Service Are a Copy of Someone Else's Risk Profile",
   "description": "Copying another company's Terms of Service gives you their risk profile, not yours. The NovaKit ToS & Privacy Policy skill drafts from your product's actual data flows and liability surface.",
   "datePublished": "2026-05-26",
-  "dateModified": "2026-07-06",
+  "dateModified": "2026-12-23",
   "author": {
     "@type": "Person",
     "@id": "https://novakit.tech/#author-snehal-patel",
@@ -279,6 +279,17 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
   .soft-cta{flex-direction:column;}
   footer{flex-direction:column;gap:16px;}
 }
+
+.gap-list{margin:32px 0;display:flex;flex-direction:column;}
+.gap-item{padding:28px 0;border-bottom:1px solid var(--border);}
+.gap-item:last-child{border-bottom:none;}
+.gap-label{display:flex;align-items:flex-start;gap:14px;margin-bottom:14px;}
+.gap-num{width:34px;height:34px;border-radius:8px;background:rgba(222,115,86,0.1);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;color:var(--accent);flex-shrink:0;margin-top:2px;}
+.gap-title{font-size:17px;font-weight:700;line-height:1.3;padding-top:6px;}
+.gap-body{font-size:15px;color:var(--muted);line-height:1.7;margin-bottom:14px;}
+.gap-trigger{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 18px;}
+.gap-trigger-label{font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;}
+.gap-trigger-text{font-size:14px;color:var(--text);line-height:1.65;}
 </style>
 </head>
 <body>
@@ -343,7 +354,7 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
 </div>
 </div>
 <article class="post-body"><div style="background:var(--surface);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:14px 18px;margin-bottom:28px;font-size:15px;line-height:1.65;"><strong style="color:var(--text);">Quick answer:</strong> <span style="color:var(--muted);">Copying a ToS from a company that looks like yours gives you the liability surface they designed for their product — not yours. The NovaKit Terms of Service &amp; Privacy Policy skill drafts from your actual data flows, user relationship, and jurisdiction.</span></div>
-<div style="background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px 28px;margin-bottom:36px;"><div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--faint);margin-bottom:14px;">In this guide</div><p style="font-size:15px;color:var(--text);line-height:1.6;margin-bottom:16px;">Terms of Service &amp; Privacy Policy is a Claude AI skill — drafts both documents from your product type, data handling, user relationship, and jurisdiction. Starting point for review, not a substitute for legal counsel on complex products.</p><ol style="margin:0;padding-left:20px;color:var(--muted);font-size:15px;line-height:1.9;"><li><a href="#what-you-actually-inherit-when-you-copy-a-tos" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What You Actually Inherit When You Copy a ToS</a></li><li><a href="#what-drafting-from-your-product-actually-changes" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What Drafting from Your Product Actually Changes</a></li><li><a href="#what-the-tos-amp-privacy-policy-skill-produces" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What the ToS &amp; Privacy Policy Skill Produces</a></li><li><a href="#copied-tos-vs-calibrated-draft-privacy-policy-data-section" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Copied ToS vs Calibrated Draft — Privacy Policy Data Section</a></li><li><a href="#who-gets-the-most-from-this-skill" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Who Gets the Most from This Skill</a></li><li><a href="#the-output-you-walk-away-with" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">The Output You Walk Away With</a></li></ol></div>
+<div style="background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px 28px;margin-bottom:36px;"><div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--faint);margin-bottom:14px;">In this guide</div><p style="font-size:15px;color:var(--text);line-height:1.6;margin-bottom:16px;">Terms of Service &amp; Privacy Policy is a Claude AI skill — drafts both documents from your product type, data handling, user relationship, and jurisdiction. Starting point for review, not a substitute for legal counsel on complex products.</p><ol style="margin:0;padding-left:20px;color:var(--muted);font-size:15px;line-height:1.9;"><li><a href="#what-you-actually-inherit-when-you-copy-a-tos" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What You Actually Inherit When You Copy a ToS</a></li><li><a href="#what-drafting-from-your-product-actually-changes" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What Drafting from Your Product Actually Changes</a></li><li><a href="#what-the-tos-amp-privacy-policy-skill-produces" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What the ToS &amp; Privacy Policy Skill Produces</a></li><li><a href="#copied-tos-vs-calibrated-draft-privacy-policy-data-section" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Copied ToS vs Calibrated Draft — Privacy Policy Data Section</a></li><li><a href="#the-five-gaps-and-when-each-one-surfaces" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">The Five Gaps — and When Each One Surfaces</a></li><li><a href="#the-check-worth-doing-before-the-trigger" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">The Check Worth Doing Before the Trigger</a></li><li><a href="#who-gets-the-most-from-this-skill" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Who Gets the Most from This Skill</a></li><li><a href="#the-output-you-walk-away-with" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">The Output You Walk Away With</a></li></ol></div>
 <div class="disclaimer">
 <strong>Note:</strong> The <a href="https://novakit.tech/skills/tos-privacy-policy">Terms of Service</a> &amp; Privacy Policy skill produces a structured draft starting point calibrated to your product and jurisdiction. It is not legal advice. Products handling sensitive data categories, operating under regulated industries, or serving users in multiple jurisdictions should have their documents reviewed by a qualified solicitor or attorney before publishing.
   </div>
@@ -435,6 +446,88 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
 </div>
 </div>
 <p>The copied version covers account data and analytics in language suitable for a consumer app. The calibrated draft describes what this product actually does — document ingestion, AI processing, output generation, and the controller/processor distinction that determines GDPR obligations — and flags the downstream requirement (a customer-facing DPA) that the Privacy Policy alone can't address. One is accurate for a different product. The other is accurate for this one.</p>
+<h2 id="the-five-gaps-and-when-each-one-surfaces">The Five Gaps — and <em>When Each One Surfaces</em></h2>
+<div class="gap-list">
+<div class="gap-item">
+<div class="gap-label">
+<div class="gap-num">1</div>
+<div class="gap-title">AI output ownership is undefined</div>
+</div>
+<div class="gap-body">
+        Most ToS templates were written before AI-generated output was a product feature. They include boilerplate IP clauses that assign ownership of user-created content — which assumes the user is the creator. When the product generates output from user inputs using an AI model, the question of who owns that output is genuinely unresolved in most jurisdictions, and requires explicit contractual language to establish the parties' agreed position. A copied ToS from a non-AI product simply doesn't address it. The clause that covers "content you submit" doesn't cover "content the product generates in response to what you submit."
+      </div>
+<div class="gap-trigger">
+<div class="gap-trigger-label">When it surfaces</div>
+<div class="gap-trigger-text">An enterprise prospect's legal team reviews the ToS during vendor assessment and asks: "Who owns outputs generated by your AI?" There's no answer in the document. The deal pauses. Alternatively, a user publishes AI-generated output from your product commercially and you need to understand what rights, if any, the ToS grants them — and finds the document silent on the question.</div>
+</div>
+</div>
+<div class="gap-item">
+<div class="gap-label">
+<div class="gap-num">2</div>
+<div class="gap-title">Subscription auto-renewal disclosures are absent or non-compliant</div>
+</div>
+<div class="gap-body">
+        California's Automatic Renewal Law, the EU's Consumer Rights Directive, and equivalent legislation in several other jurisdictions require specific pre-purchase disclosures about auto-renewal — not just a clause in the ToS, but conspicuous disclosure before the subscription is entered into. Many copied ToS documents include a subscription clause that describes auto-renewal in general terms without the specific disclosure language, timing requirements, or cancellation mechanism mandates these laws require. A competitor operating under different legal advice, or incorporated in a different jurisdiction, may have structured their disclosures differently — and copying their ToS copies their structure, not necessarily a compliant one.
+      </div>
+<div class="gap-trigger">
+<div class="gap-trigger-label">When it surfaces</div>
+<div class="gap-trigger-text">A user disputes a renewal charge with their bank, citing that they weren't clearly informed of the auto-renewal terms at signup. The chargeback process involves a review of whether the merchant's ToS and checkout flow met disclosure requirements. Or, more directly: a state AG or consumer protection authority queries subscription disclosure practices — a growing area of regulatory attention in the US and EU.</div>
+</div>
+</div>
+<div class="gap-item">
+<div class="gap-label">
+<div class="gap-num">3</div>
+<div class="gap-title">The limitation of liability doesn't match the product's actual risk surface</div>
+</div>
+<div class="gap-body">
+        Limitation of liability clauses cap the damages a company can be held responsible for. The appropriate cap — and the categories of liability to exclude — depend on what the product does and what goes wrong when it fails. A document processing tool that produces incorrect output has a different liability surface than a communication platform, an e-commerce marketplace, or a productivity app. Copied ToS documents import the liability structure of the source product. If that structure caps liability at "fees paid in the last three months" for a product whose customers pay $500/month, but your product's customers pay $5,000/month, the clause works differently than it did in the original. If the source product excludes liability for data loss but your product is the system of record for user data, the exclusion may not hold.
+      </div>
+<div class="gap-trigger">
+<div class="gap-trigger-label">When it surfaces</div>
+<div class="gap-trigger-text">A customer suffers a loss they attribute to your product — incorrect output acted on, data unavailable during a critical period, a transaction processed incorrectly — and a lawyer reviews what your ToS actually limits. The answer may be different from what you assumed, and different from what you need it to be.</div>
+</div>
+</div>
+<div class="gap-item">
+<div class="gap-label">
+<div class="gap-num">4</div>
+<div class="gap-title">The Privacy Policy describes data flows the product doesn't have — and omits ones it does</div>
+</div>
+<div class="gap-body">
+        Privacy Policies are descriptions of fact — what data is collected, how it's processed, who it's shared with, how long it's retained. Copying them from another product means publishing a factual description of a different product's data practices. The source product may use an analytics provider you don't use — named in their Privacy Policy and therefore named in yours after copying. Your product may process user data through an AI pipeline the source product doesn't have — meaning that processing is undisclosed in your Privacy Policy. Under GDPR, UK GDPR, and CCPA, a Privacy Policy that is inaccurate about actual data practices — whether by omission or commission — is a compliance breach independent of whether any harm results.
+      </div>
+<div class="gap-trigger">
+<div class="gap-trigger-label">When it surfaces</div>
+<div class="gap-trigger-text">A user submits a GDPR subject access request. Processing their request requires understanding what data you hold and what you do with it — and comparing that against what your Privacy Policy says you do. Discrepancies between actual practice and stated practice are the precise thing data protection authorities look for. Alternatively: a reporter or researcher reads your Privacy Policy carefully and notices it mentions tools your product's network requests don't show.</div>
+</div>
+</div>
+<div class="gap-item">
+<div class="gap-label">
+<div class="gap-num">5</div>
+<div class="gap-title">The ToS doesn't address what happens when the product is used as intended but produces a harmful output</div>
+</div>
+<div class="gap-body">
+        Generic ToS documents disclaim liability for misuse — users who violate acceptable use policies, use the product for illegal purposes, or act outside the terms. What they typically don't address is the harder scenario: a user who uses the product exactly as intended and receives output that causes them harm. For AI products — writing tools, legal drafting tools, financial analysis tools, health-adjacent tools — this is the most likely dispute scenario. A user who followed the product's instructions, used the output as the product suggested, and experienced a negative consequence has a different claim than a user who misused the product. Copied ToS documents, written for pre-AI or non-advisory products, often have no language addressing this distinction.
+      </div>
+<div class="gap-trigger">
+<div class="gap-trigger-label">When it surfaces</div>
+<div class="gap-trigger-text">A user of a legal drafting tool submits an AI-generated document that turns out to be materially incorrect for their jurisdiction, and they incur costs as a result. They acted in good faith, followed the product's guidance, and the output was wrong. The question of what the ToS says about reliance on AI-generated outputs — and whether the disclaimer language covers this scenario — becomes immediately relevant.</div>
+</div>
+</div>
+</div>
+<div class="callout callout-blue">
+<div class="callout-icon">💡</div>
+<div class="callout-content">
+<div class="callout-label">The pattern across all five</div>
+<p>Every gap above is product-specific — it exists because the copied ToS was written for a product that either doesn't have the feature in question, handles it differently, or operates under different legal constraints. A document calibrated to your product addresses these gaps because it starts from what your product actually does, not from what a comparable-looking product does.</p>
+</div>
+</div>
+<h2 id="the-check-worth-doing-before-the-trigger">The Check Worth Doing <em>Before the Trigger</em></h2>
+<p>Each of these gaps is fixable before it surfaces. The check is straightforward: read your current ToS and Privacy Policy with the question "does this describe my product?" at each section. Not "is this reasonable?" or "is this standard?" — but "is this accurate for the product users are actually using?"</p>
+<div class="pull-quote">
+<p>The question isn't whether your ToS <em>looks</em> like a real legal document. It's whether it describes the product your users are actually using.</p>
+</div>
+<p>Where the answer is no — where the document describes a data flow you don't have, omits a feature category that exists, or is silent on a scenario your product creates — that section needs updating. The five gaps above are the most common places to start looking.</p>
+<p>The <a href="../skills/tos-privacy-policy">NovaKit Terms of Service &amp; Privacy Policy skill</a> handles this by drafting from your product's actual parameters rather than from a generic template. Six inputs — product type, data collected, user relationship, billing model, AI processing if present, and jurisdiction — produce documents that describe your product from the first clause. The AI output ownership section exists if you need it. The auto-renewal disclosures are calibrated to your billing model and jurisdiction. The liability limitation reflects your actual risk surface. The Privacy Policy lists what you actually collect. Both documents come with jurisdiction flags and review annotations on the provisions most likely to need attention.</p>
 <hr class="post-divider"/>
 <h2 id="who-gets-the-most-from-this-skill">Who Gets the Most from <em>This Skill</em></h2>
 <div class="callout callout-green">
@@ -460,7 +553,7 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
 <span class="soft-cta-price">$15 · instant download · 7-day refund</span>
 </div>
 </div>
-<!-- nk-ilink-pair --><p><strong>Related reading:</strong> <a href="https://novakit.tech/blog/terms-of-service-privacy-policy-what-copied-tos-misses">Five Things a Copied Terms of Service Fails to Cover — and When They Surface</a></p><!-- /nk-ilink-pair -->
+<!-- /nk-ilink-pair -->
 <div class="post-tags">
 <span class="tags-label">Tags</span>
 <span class="tag">Terms of Service</span>
@@ -473,11 +566,6 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
 <section class="related-section">
 <div class="related-label">More from the blog</div>
 <div class="related-grid">
-<a class="related-card" href="terms-of-service-privacy-policy-what-copied-tos-misses">
-<div class="rc-cat">AI for Work</div>
-<div class="rc-title">Five Things a Copied Terms of Service Fails to Cover — and Why They Surface at the Worst Moment</div>
-<div class="rc-meta">26 May 2026 · 6 min read</div>
-</a>
 <a class="related-card" href="nda-contract-draft">
 <div class="rc-cat">Skill Deep-Dive</div>
 <div class="rc-title">The NDA That Looks Complete and Protects Almost Nothing</div>

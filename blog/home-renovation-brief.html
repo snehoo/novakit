@@ -34,7 +34,7 @@
   "headline": "Home Renovation Brief That Contractors Actually Use",
   "description": "A home renovation brief Claude skill that researches scope, sequencing, and material specs before writing — so contractors quote accurately and work starts on time.",
   "datePublished": "2026-06-01",
-  "dateModified": "2026-07-06",
+  "dateModified": "2026-12-23",
   "author": {
     "@type": "Person",
     "@id": "https://novakit.tech/#author-snehal-patel",
@@ -359,7 +359,7 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
 </div>
 </div>
 <article class="post-body"><div style="background:var(--surface);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:14px 18px;margin-bottom:28px;font-size:15px;line-height:1.65;"><strong style="color:var(--text);">Quick answer:</strong> <span style="color:var(--muted);">Most homeowners hand contractors a list of wants. Contractors need a scope document. The Home Renovation Brief skill closes that gap — researching materials, sequencing, and trade dependencies before it writes a single line.</span></div>
-<div style="background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px 28px;margin-bottom:36px;"><div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--faint);margin-bottom:14px;">In this guide</div><p style="font-size:15px;color:var(--text);line-height:1.6;margin-bottom:16px;">Home Renovation Brief is a Claude AI skill — produces a contractor-ready project scope document with material specs, trade sequencing, and budget framework.</p><ol style="margin:0;padding-left:20px;color:var(--muted);font-size:15px;line-height:1.9;"><li><a href="#why-vague-briefs-cost-real-money" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Why Vague Briefs Cost Real Money</a></li><li><a href="#what-live-research-changes-for-renovation-planning" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What Live Research Changes for Renovation Planning</a></li><li><a href="#what-the-home-renovation-brief-skill-produces" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What the Home Renovation Brief Skill Produces</a></li><li><a href="#what-generic-ai-actually-produces" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What Generic AI Actually Produces</a></li><li><a href="#who-gets-the-most-from-the-renovation-brief-skill" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Who Gets the Most from the Renovation Brief Skill</a></li><li><a href="#what-you-walk-away-with" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What You Walk Away With</a></li></ol></div>
+<div style="background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px 28px;margin-bottom:36px;"><div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--faint);margin-bottom:14px;">In this guide</div><p style="font-size:15px;color:var(--text);line-height:1.6;margin-bottom:16px;">Home Renovation Brief is a Claude AI skill — produces a contractor-ready project scope document with material specs, trade sequencing, and budget framework.</p><ol style="margin:0;padding-left:20px;color:var(--muted);font-size:15px;line-height:1.9;"><li><a href="#why-vague-briefs-cost-real-money" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Why Vague Briefs Cost Real Money</a></li><li><a href="#what-live-research-changes-for-renovation-planning" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What Live Research Changes for Renovation Planning</a></li><li><a href="#what-the-home-renovation-brief-skill-produces" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What the Home Renovation Brief Skill Produces</a></li><li><a href="#what-generic-ai-actually-produces" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What Generic AI Actually Produces</a></li><li><a href="#what-the-contractor-is-actually-reading-for" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What the Contractor Is Actually Reading For</a></li><li><a href="#what-a-contractor-ready-brief-contains" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What a Contractor-Ready Brief Contains</a></li><li><a href="#who-gets-the-most-from-the-renovation-brief-skill" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Who Gets the Most from the Renovation Brief Skill</a></li><li><a href="#what-you-walk-away-with" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">What You Walk Away With</a></li></ol></div>
 <p>You've spent weeks on Pinterest. You know roughly what you want — open up the kitchen, replace the flooring, maybe add a bathroom downstairs. You sit down with Claude, describe the project, and get back three beautifully written paragraphs about your vision. Then you hand it to a contractor and they look at you blankly. That's not a brief. That's a mood board in prose.</p>
 <p>Contractors need to know which trades are involved, in what order, what materials they're specifying against, and what the structural or permit implications might be. Without that, they can't give you an accurate quote. They guess. You get a number that either blows your budget or comes in suspiciously low — and you find out why three weeks into the project.</p>
 <p>The Home <a href="https://novakit.tech/skills/home-renovation-brief">Renovation Brief</a> skill was built to produce the document a contractor actually needs, not the one that feels satisfying to write. It researches before it writes: current material specifications, typical trade sequencing for the scope you've described, permit considerations by project type, and the dependency chain that determines what has to happen before what.</p>
@@ -454,6 +454,57 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
 </div>
 </div>
 <p>The generic version is a wish list. The skill version is a working document. The structural pre-requisites section alone — flagging the need for a structural engineer's sign-off and a party wall notice — can save weeks of delay that would otherwise hit after a contractor has mobilised on site.</p>
+<h2 id="what-the-contractor-is-actually-reading-for">What the <em>Contractor Is Actually Reading For</em></h2>
+<p>When a contractor reviews a brief, they're answering four questions in sequence: What am I being asked to do? What are the structural or service constraints I need to account for? Which trades are involved and in what order? And can I price this accurately against a defined scope, or am I guessing?</p>
+<p>A generic AI output typically answers none of these cleanly. The scope is implied rather than defined. The structural constraints aren't surfaced. The trade sequence doesn't exist. And because the material specifications are aesthetic rather than technical, the contractor is essentially creating their own brief from your vision statement and pricing against their interpretation.</p>
+<div class="pull-quote">
+<p>When three contractors quote the same project and the numbers are £30,000 apart, the usual explanation isn't incompetence — it's that they were <em>quoting three different briefs</em> they each invented from the same vague document.</p>
+</div>
+<p>A well-structured brief fixes this. Not because it removes all ambiguity — experienced contractors will always have clarifying questions — but because it eliminates the structural ambiguity that produces wildly different quotes and the surprise variation orders that appear three weeks in.</p>
+<h2 id="what-a-contractor-ready-brief-contains">What a <em>Contractor-Ready Brief</em> Contains</h2>
+<p>The difference between a renovation description and a renovation brief is structural, not stylistic. Here's what each section needs to contain for a contractor to actually use it.</p>
+<table class="compare-table">
+<thead>
+<tr>
+<th>Document element</th>
+<th>Generic AI output</th>
+<th>Contractor-ready brief</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scope definition</td>
+<td>Describes desired end result ("open plan kitchen/diner")</td>
+<td>Lists works in scope line by line; explicitly names exclusions</td>
+</tr>
+<tr>
+<td>Material specification</td>
+<td>Aesthetic reference ("timber flooring," "bifold doors")</td>
+<td>Technical spec: product type, grade, finish, subfloor requirement, supply-and-fit or supply-only split</td>
+</tr>
+<tr>
+<td>Trade sequencing</td>
+<td>Not present</td>
+<td>Named trade order with dependencies flagged (e.g. first fix M&amp;E before plastering, screed before tiling)</td>
+</tr>
+<tr>
+<td>Structural flags</td>
+<td>Not present</td>
+<td>Load-bearing elements identified; SE sign-off requirements noted as action items</td>
+</tr>
+<tr>
+<td>Permit requirements</td>
+<td>Not present</td>
+<td>Likely planning and building regulations requirements identified by project type</td>
+</tr>
+<tr>
+<td>Budget framework</td>
+<td>Single budget figure</td>
+<td>Line-item breakdown by trade and material category with contingency guidance</td>
+</tr>
+</tbody>
+</table>
+<p>The Home Renovation Brief skill produces this document — not from a template, but from research calibrated to your specific project type. A loft conversion brief has different structural considerations than a kitchen extension. A period property flags different items than a 1990s new-build. The skill researches what your project type actually requires before it writes a word.</p>
 <hr class="post-divider"/>
 <h2 id="who-gets-the-most-from-the-renovation-brief-skill">Who Gets the Most from <em>the Renovation Brief Skill</em></h2>
 <div class="callout callout-green">
@@ -480,7 +531,7 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
 <span class="soft-cta-price">$5 · instant download · 7-day refund</span>
 </div>
 </div>
-<!-- nk-ilink-pair --><p><strong>Related reading:</strong> <a href="https://novakit.tech/blog/home-renovation-brief-why-generic-ai-fails-contractors">Why Generic AI Renovation Planning Fails at the Contractor Meeting</a></p><!-- /nk-ilink-pair -->
+<!-- /nk-ilink-pair -->
 <div class="post-tags">
 <span class="tags-label">Tags</span>
 <span class="tag">Home Renovation</span>
@@ -493,12 +544,6 @@ footer{border-top:1px solid var(--border);padding:28px 40px;display:flex;align-i
 <section class="related-section">
 <div class="related-label">More from the blog</div>
 <div class="related-grid">
-<!-- TODO: update when live -->
-<a class="related-card" href="home-renovation-brief-why-generic-ai-fails-contractors">
-<div class="rc-cat">AI for Work</div>
-<div class="rc-title">Why Generic AI Renovation Planning Fails When It Reaches a Contractor</div>
-<div class="rc-meta">1 Jun 2026 · 5 min read</div>
-</a>
 <!-- TODO: update when live -->
 <a class="related-card" href="business-plan">
 <div class="rc-cat">Skill Deep-Dive</div>

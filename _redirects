@@ -21,6 +21,30 @@
 /delivery-old.html /delivery/ 301
 /delivery-old /delivery/ 301
 
+# 2026-12-23: near-duplicate posts merged into one page per skill
+/blog/home-renovation-brief-why-generic-ai-fails-contractors.html /blog/home-renovation-brief 301
+/blog/home-renovation-brief-why-generic-ai-fails-contractors /blog/home-renovation-brief 301
+/blog/recipe-development-prompt-why-generic-ai-recipes-fail.html /blog/recipe-development-prompt 301
+/blog/recipe-development-prompt-why-generic-ai-recipes-fail /blog/recipe-development-prompt 301
+/blog/real-estate-photo-prompt-why-generic-fails.html /blog/real-estate-photo-prompt 301
+/blog/real-estate-photo-prompt-why-generic-fails /blog/real-estate-photo-prompt 301
+/blog/cover-letter-writer-why-yours-gets-skipped.html /blog/cover-letter-writer 301
+/blog/cover-letter-writer-why-yours-gets-skipped /blog/cover-letter-writer 301
+/blog/terms-of-service-privacy-policy-what-copied-tos-misses.html /blog/terms-of-service-privacy-policy 301
+/blog/terms-of-service-privacy-policy-what-copied-tos-misses /blog/terms-of-service-privacy-policy 301
+/blog/wedding-invitation-your-invitation-sets-the-tone.html /blog/wedding-invitation 301
+/blog/wedding-invitation-your-invitation-sets-the-tone /blog/wedding-invitation 301
+/blog/screenplay-script-that-describes-what-happens.html /blog/screenplay-script 301
+/blog/screenplay-script-that-describes-what-happens /blog/screenplay-script 301
+/blog/screenplay-script-why-yours-reads-like-a-summary.html /blog/screenplay-script 301
+/blog/screenplay-script-why-yours-reads-like-a-summary /blog/screenplay-script 301
+/blog/the-screenplay-ai-gets-wrong-and-what-a-trained-script-skill-fixes.html /blog/screenplay-script 301
+/blog/the-screenplay-ai-gets-wrong-and-what-a-trained-script-skill-fixes /blog/screenplay-script 301
+/blog/grant-proposal-writing.html /blog/grant-proposal-writing-why-generic-fails 301
+/blog/grant-proposal-writing /blog/grant-proposal-writing-why-generic-fails 301
+/blog/investor-update-email.html /blog/investor-update-email-what-weak-updates-cost 301
+/blog/investor-update-email /blog/investor-update-email-what-weak-updates-cost 301
+
 # Old test-slug blog post → proper URL
 /blog/youtube-thumbnail-prompt-blog-test.html /blog/youtube-thumbnail-ctr-guide 301
 /blog/youtube-thumbnail-prompt-blog-test /blog/youtube-thumbnail-ctr-guide 301
@@ -72,8 +96,8 @@
 # Capital → lowercase redirects for all mixed-case blog filenames
 /blog/The-Short-Story-AI-Gets-Right-When-It-Knows-Your-Genre.html /blog/the-short-story-ai-gets-right-when-it-knows-your-genre 301
 /blog/The-Short-Story-AI-Gets-Right-When-It-Knows-Your-Genre /blog/the-short-story-ai-gets-right-when-it-knows-your-genre 301
-/blog/The-Screenplay-AI-Gets-Wrong-and-What-a-Trained-Script-Skill-Fixes.html /blog/the-screenplay-ai-gets-wrong-and-what-a-trained-script-skill-fixes 301
-/blog/The-Screenplay-AI-Gets-Wrong-and-What-a-Trained-Script-Skill-Fixes /blog/the-screenplay-ai-gets-wrong-and-what-a-trained-script-skill-fixes 301
+/blog/The-Screenplay-AI-Gets-Wrong-and-What-a-Trained-Script-Skill-Fixes.html /blog/screenplay-script 301
+/blog/The-Screenplay-AI-Gets-Wrong-and-What-a-Trained-Script-Skill-Fixes /blog/screenplay-script 301
 /blog/Why-AI-Poetry-Reads-Like-a-Greeting-Card-and-How-to-Fix-It.html /blog/why-ai-poetry-reads-like-a-greeting-card-and-how-to-fix-it 301
 /blog/Why-AI-Poetry-Reads-Like-a-Greeting-Card-and-How-to-Fix-It /blog/why-ai-poetry-reads-like-a-greeting-card-and-how-to-fix-it 301
 /blog/Your-Brand-Voice-Is-the-One-Thing-AI-cant-fake.html /blog/your-brand-voice-is-the-one-thing-ai-cant-fake 301
